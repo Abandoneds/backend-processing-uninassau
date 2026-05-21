@@ -1,7 +1,6 @@
 
 // =====================================================
-// FUGA DO DETRAN - FINAL EDITION
-// Processing 4
+// FUGA DO DETRAN
 // =====================================================
 
 int t = 32;
@@ -111,7 +110,7 @@ void desenharMapa() {
 }
 
 // =====================================================
-// JOGADOR (SPRITE MELHORADO)
+// JOGADOR
 // =====================================================
 
 void desenharJogador() {
@@ -160,7 +159,7 @@ void moverJogador() {
 }
 
 // =====================================================
-// DETRAN IA MELHORADA
+// IA DO DETRAN
 // =====================================================
 
 void moverDetran() {
@@ -204,7 +203,7 @@ void moverIA(int x, int y, int id) {
 }
 
 // =====================================================
-// DETRAN (SPRITE + SIRENE VISUAL)
+// SPRITES E MOVIMENTAÇÃO DETRAN
 // =====================================================
 
 void desenharDetran(int x, int y, boolean sirene) {
@@ -333,7 +332,7 @@ void keyPressed() {
     venceu = false;
     estado = 0;
 
-    // reset mapa
+    // RESETANDO O MAPA
     for (int y = 0; y < linhas; y++)
       for (int x = 0; x < colunas; x++)
         if (base[y][x] == 2) base[y][x] = 0;
